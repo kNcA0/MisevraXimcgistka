@@ -1,0 +1,49 @@
+﻿<Page x:Class="MisevraXimcgistka.View.Pages.OrdersPagexaml"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:MisevraXimcgistka.View.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="600" d:DesignWidth="800"
+       Title="Заказы">
+    <Grid Background="#E8F5E9">
+        <StackPanel Margin="20">
+            <TextBlock Text="ЗАКАЗЫ" FontSize="20"  FontWeight="Bold"  Foreground="#2E7D32" HorizontalAlignment="Center" Margin="0,0,0,20"/>
+            <DataGrid x:Name="OrdersDataGrid"  AutoGenerateColumns="False"  Height="300" Margin="0,0,0,20" SelectionChanged="OrdersDataGrid_SelectionChanged">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="ID" Binding="{Binding id}" Width="50"/>
+                    <DataGridTextColumn Header="Клиент ID" Binding="{Binding customer_id}" Width="80"/>
+                    <DataGridTextColumn Header="Услуга ID" Binding="{Binding service_id}" Width="80"/>
+                    <DataGridTextColumn Header="Дата" Binding="{Binding order_date, StringFormat=d}" Width="100"/>
+                    <DataGridTextColumn Header="Статус" Binding="{Binding status_}" Width="100"/>
+                </DataGrid.Columns>
+            </DataGrid>
+            <StackPanel HorizontalAlignment="Center" Margin="0,0,0,20">
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <TextBlock Text="Клиент:" Width="80" VerticalAlignment="Center"/>
+                    <ComboBox x:Name="CustomerComboBox" Width="200" DisplayMemberPath="name_" SelectedValuePath="id"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <TextBlock Text="Услуга:" Width="80" VerticalAlignment="Center"/>
+                    <ComboBox x:Name="ServiceComboBox" Width="200" DisplayMemberPath="name_" SelectedValuePath="id"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <TextBlock Text="Дата:" Width="80" VerticalAlignment="Center"/>
+                    <DatePicker x:Name="OrderDatePicker" Width="200"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal">
+                    <TextBlock Text="Статус:" Width="80" VerticalAlignment="Center"/>
+                    <TextBox x:Name="StatusTextBox" Width="200"/>
+                </StackPanel>
+            </StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center">
+                <Button Content="ДОБАВИТЬ" Width="120" Height="40" Background="#D7CCC8" BorderBrush="#9E9E9E" BorderThickness="2" Foreground="White" FontWeight="Bold" Margin="0,0,10,0"  Click="Button_Click"/>
+                <Button Content="ИЗМЕНИТЬ" Width="120" Height="40"  Background="#D7CCC8" BorderBrush="#9E9E9E" BorderThickness="2" Foreground="White" FontWeight="Bold" Margin="0,0,10,0" Click="Button_Click_1"/>
+                <Button Content="УДАЛИТЬ" Width="120" Height="40" Background="#D7CCC8" BorderBrush="#9E9E9E" BorderThickness="2" Foreground="White" FontWeight="Bold" Margin="0,0,10,0" Click="Button_Click_2"/>
+                <Button Content="ОБНОВИТЬ" Width="120" Height="40" Background="#D7CCC8" BorderBrush="#9E9E9E" BorderThickness="2" Foreground="White" FontWeight="Bold" Margin="0,0,10,0" Click="Button_Click_3"/>
+                <Button Content="НАЗАД" Width="120" Height="40" Background="#D7CCC8" BorderBrush="#9E9E9E" BorderThickness="2" Foreground="White" FontWeight="Bold" Click="Button_Click_4"/>
+            </StackPanel>
+        </StackPanel>
+    </Grid>
+</Page>

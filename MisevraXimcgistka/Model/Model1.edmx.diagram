@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="6d77ad75046f47b78ce1a9d9c8326acc" Name="Diagram1">
+        <EntityTypeShape EntityType="MisevraXimchistka2Model.assignments" Width="1.5" PointX="5.25" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="MisevraXimchistka2Model.customers" Width="1.5" PointX="0.75" PointY="1.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MisevraXimchistka2Model.employees" Width="1.5" PointX="3" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MisevraXimchistka2Model.orders" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="MisevraXimchistka2Model.services_" Width="1.5" PointX="0.75" PointY="5.375" IsExpanded="true" />
+        <EntityTypeShape EntityType="MisevraXimchistka2Model.sysdiagrams" Width="1.5" PointX="5.75" PointY="4.75" IsExpanded="true" />
+        <AssociationConnector Association="MisevraXimchistka2Model.FK__assignmen__emplo__6754599E" ManuallyRouted="false" />
+        <AssociationConnector Association="MisevraXimchistka2Model.FK__assignmen__order__66603565" ManuallyRouted="false" />
+        <AssociationConnector Association="MisevraXimchistka2Model.FK__orders__customer__628FA481" ManuallyRouted="false" />
+        <AssociationConnector Association="MisevraXimchistka2Model.FK__orders__service___6383C8BA" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>

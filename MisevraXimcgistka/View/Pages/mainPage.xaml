@@ -1,0 +1,19 @@
+﻿<Page x:Class="MisevraXimcgistka.View.Pages.mainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:MisevraXimcgistka.View.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+        Title="Химчистка - Главное меню">
+    <Grid Background="#E8F5E9">
+        <StackPanel HorizontalAlignment="Center"  VerticalAlignment="Center"  Width="300">
+            <TextBlock Text="ХИМЧИСТКА"  FontSize="24"  FontWeight="Bold"  Foreground="#2E7D32" HorizontalAlignment="Center" Margin="0,0,0,30"/>
+            <Button Content="ЗАКАЗЫ"  Height="50"  Margin="0,0,0,15" Background="#D7CCC8" BorderBrush="#9E9E9E"  BorderThickness="2" Foreground="White" FontSize="16" FontWeight="Bold" Click="Button_Click"/>
+            <Button Content="КЛИЕНТЫ" Height="50" Margin="0,0,0,15" Background="#D7CCC8" BorderBrush="#9E9E9E" BorderThickness="2" Foreground="White"  FontSize="16" FontWeight="Bold" Click="Button_Click_1"/>
+            <Button Content="УСЛУГИ" Height="50"  Margin="0,0,0,15"  Background="#D7CCC8"  BorderBrush="#9E9E9E" BorderThickness="2" Foreground="White" FontSize="16" FontWeight="Bold" Click="Button_Click_2"/>
+            <Button Content="ВЫХОД"  Height="50"  Margin="0,20,0,0" Background="#D7CCC8" BorderBrush="#9E9E9E" BorderThickness="2" Foreground="White" FontSize="16" FontWeight="Bold" Click="Button_Click_3"/>
+        </StackPanel>
+    </Grid>
+</Page>
